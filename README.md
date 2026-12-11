@@ -13,7 +13,7 @@ Megurine Luka (巡音ルカ) is a Japanese VOCALOID developed by Crypton Future 
 - Redistribution of Voicebank Allowed: No
 - Alteration of Voicebank/Oto.ini Allowed: Yes (Personal use only)
 
-## First test bank
+## Megurine Luka V2
 Test description 2
 - Type: UTAU
 - Languages: Japanese | 日本語
